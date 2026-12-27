@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chai &amp; Tandoor menu</title>
+<meta name="claude:search" content="A sample restaurant food menu for a fictional eatery, Chai and Tandoor. A diner browses starters, mains, breads and drinks with prices in rupees and can show only vegetarian dishes. A mobile QR menu page.">
+<link href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f8f5;--ink:#10302a;--head:#0d5c4b;--on:#fff;--line:#bfd6cc;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f201c;--ink:#e6f2ed;--head:#7fd1bb;--on:#0f201c;--line:#2c4a42}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f201c;--ink:#e6f2ed;--head:#7fd1bb;--on:#0f201c;--line:#2c4a42}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Mukta,system-ui,sans-serif}
+main{max-width:34rem;margin:auto;padding:24px 20px 40px}
+h1,h2{font-family:'Yatra One',Georgia,serif;font-weight:400;color:var(--head);line-height:1.2}
+h1{font-size:2.6rem;margin:0}
+h2{font-size:1.5rem;margin:32px 0 4px;border-bottom:3px double var(--line)}
+ul{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+b{font-weight:600;white-space:nowrap}
+i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#1f9d4c;margin-right:8px}
+i.n{background:#c0392b}
+button{font:600 1rem Mukta,system-ui,sans-serif;margin-top:16px;padding:8px 16px;border:2px solid var(--head);border-radius:6px;background:none;color:var(--head)}
+button[aria-pressed=true]{background:var(--head);color:var(--on)}
+.veg .nv{display:none}
+</style>
+</head>
+<body>
+<main>
+<h1>Chai &amp; Tandoor</h1>
+<p>Sample menu. Green dot is veg, red is non-veg.</p>
+<button aria-pressed="false" onclick="this.setAttribute('aria-pressed',document.body.classList.toggle('veg'))">Show veg only</button>
+<h2>Starters</h2>
+<ul>
+<li><span><i></i>Paneer tikka</span><b>₹180</b></li>
+<li><span><i></i>Veg spring rolls</span><b>₹120</b></li>
+<li class="nv"><span><i class="n"></i>Chicken tikka</span><b>₹220</b></li>
+</ul>
+<h2>Main course</h2>
+<ul>
+<li><span><i></i>Dal makhani</span><b>₹160</b></li>
+<li><span><i></i>Paneer butter masala</span><b>₹210</b></li>
+<li class="nv"><span><i class="n"></i>Butter chicken</span><b>₹280</b></li>
+<li class="nv"><span><i class="n"></i>Chicken biryani</span><b>₹240</b></li>
+</ul>
+<h2>Breads and rice</h2>
+<ul>
+<li><span><i></i>Butter naan</span><b>₹45</b></li>
+<li><span><i></i>Tandoori roti</span><b>₹20</b></li>
+<li><span><i></i>Jeera rice</span><b>₹110</b></li>
+</ul>
+<h2>Drinks and sweets</h2>
+<ul>
+<li><span><i></i>Masala chai</span><b>₹25</b></li>
+<li><span><i></i>Sweet lassi</span><b>₹70</b></li>
+<li><span><i></i>Gulab jamun, 2 pieces</span><b>₹60</b></li>
+</ul>
+</main>
+</body>
+</html>
